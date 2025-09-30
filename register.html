@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | Fresh Farm</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="min-h-screen flex flex-col md:flex-row">
+
+  <!-- Form Section -->
+  <div class="w-full md:w-1/2 flex flex-col justify-center items-center px-6 py-12">
+    <div class="w-full max-w-sm">
+      <h2 class="text-2xl font-bold mb-2">Get Started Now</h2>
+
+      <form class="space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded px-3 py-2 shadow-sm focus:outline-none focus:ring-green-600 focus:border-green-600" placeholder="What we call you?">
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700">Email address</label>
+          <input type="email" id="email" name="email" class="mt-1 block w-full border border-gray-300 rounded px-3 py-2 shadow-sm focus:outline-none focus:ring-green-600 focus:border-green-600" placeholder="Enter your email">
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+          <input type="password" id="password" name="password" class="mt-1 block w-full border border-gray-300 rounded px-3 py-2 shadow-sm focus:outline-none focus:ring-green-600 focus:border-green-600" placeholder="Enter your password">
+          <div class="mt-1 text-right">
+            <a href="#" class="text-sm text-green-600 hover:underline">Forgot password?</a>
+          </div>
+        </div>
+
+        <a href="login.html" class="w-full block text-center bg-green-600 text-white py-2 rounded hover:bg-green-700">Signing Up</a>
+      </form>
+
+      <div class="my-6 text-center text-gray-500 text-sm">or</div>
+
+      <div class="flex flex-col gap-3">
+        <button class="flex items-center justify-center gap-2 border rounded py-2 hover:bg-gray-100">
+          <img src="https://www.svgrepo.com/show/475656/google-color.svg" class="w-5 h-5" alt="Google">
+          Sign in with Google
+        </button>
+        <button class="flex items-center justify-center gap-2 border rounded py-2 hover:bg-gray-100">
+          <img src="../Gambar/apple_731985.png" class="w-5 h-5" alt="Apple">
+          Sign in with Apple
+        </button>
+      </div>
+
+      <p class="mt-6 text-center text-sm text-gray-700">
+        Already have an account? <a href="login.html" class="text-green-600 font-semibold">Login</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Gambar Kanan -->
+  <div class="hidden md:block md:w-1/2">
+    <img src="../Gambar/Banner/3-easy-ways-to-eat-more-vegetables.jpg" alt="Vegetables" class="w-full h-full object-cover">
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+body {
+    font-family: "Goudy Bookletter 1911", sans-serif;
+}
+nav {
+    font-family: cursive;
+}
+header a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+header a:hover {
+  color: #16a34a;
+}
+.hero {
+  background-image: url('../../Lecture_HCI/Gambar/Banner/1686801825_en-idei-club-p-fruits-background-dizain-krasivo-6.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.product-card img {
+  max-height: 100px;
+  object-fit: contain;
+}
+.testimonial-card {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+footer p {
+  margin-bottom: 4px;
+}
+.category-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  font-weight: bold;
+  height: 240px;
+  overflow: hidden;
+}
+.category-box img {
+  width: var(--category-img-size);
+  height: var(--category-img-size);
+  object-fit: contain;
+  flex-shrink: 0;
+  padding-left: 100px;
+}
+:root {
+    --category-img-size: 400px;
+}
+.category-box span {
+    text-align: right;
+    flex-grow: 5;
+    font-size: 1.5rem;
+    padding-right: 50px;
+}
+.custom-title {
+    color:#16a34a;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: -2rem;
+}
+.Product-segment {
+    font-size: 70px;
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('../Font/public-sans.black.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.category-box .Product-segment {
+  font-family: 'MyCustomFont', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+@font-face {
+    font-family: 'FontHeader';
+    src: url('../Font/aileron.regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+.header-font {
+  font-family: 'FontHeader', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+@keyframes fade-in {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  .animate-fade-in {
+    animation: fade-in 0.2s ease-out;
+  }

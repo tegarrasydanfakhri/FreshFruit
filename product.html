@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Products | Fresh Farm</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="filter.js"></script>
+</head>
+<body class="bg-white">
+  <header class="p-6 shadow-md bg-white relative">
+  <div class="relative flex items-center justify-center gap-10 max-w-screen-xl mx-auto">
+    
+    <!-- PRODUCT -->
+    <a href="product.html" class="hover:text-green-600 text-sm hidden md:block">PRODUCT</a>
+
+    <!-- LOGO FRESH FARM -->
+    <a href="index.html">
+      <h1 class="text-xl font-bold" style="color: purple;">
+        Fresh<span style="color: #397a53"> Farm</span>
+      </h1>
+    </a>
+
+    <!-- CART -->
+    <a href="cart.html" class="relative hover:text-green-600 text-sm hidden md:block">
+      CART
+      <span id="cart-count" class="absolute -top-2 -right-4 bg-red-600 text-white text-xs rounded-full px-2 hidden">0</span>
+    </a>
+
+    <!-- PROFILE ICON (kanan atas) -->
+    <a href="login.html" class="absolute right-6 top-1/2 transform -translate-y-1/2 hidden md:flex items-center gap-2 text-sm text-gray-700">
+      <span>Log out</span>
+      <img src="../Gambar/png-transparent-computer-icons-google-account-scalable-graphics-computer-file-my-account-icon-rim-123rf-symbol-thumbnail.png"
+           class="w-6 h-6" alt="Profile Icon" />
+    </a>
+
+    <!-- Hamburger Button for Mobile -->
+    <button id="hamburger" class="absolute left-4 top-1/2 transform -translate-y-1/2 md:hidden">
+      ☰
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden hidden px-6 py-4 bg-white border-t border-gray-200 flex flex-col gap-3 text-sm">
+    <a href="product.html" class="hover:text-green-600">PRODUCT</a>
+    <a href="cart.html" class="hover:text-green-600 relative">
+      CART
+      <span class="absolute -top-2 -right-4 bg-red-600 text-white text-xs rounded-full px-2 hidden">0</span>
+    </a>
+    <a href="login.html" class="flex items-center gap-2 text-gray-700">
+      <span>Log out</span>
+      <img src="../Gambar/png-transparent-computer-icons-google-account-scalable-graphics-computer-file-my-account-icon-rim-123rf-symbol-thumbnail.png"
+           class="w-6 h-6" alt="Profile Icon" />
+    </a>
+  </div>
+</header>
+  
+ <section class="bg-cover bg-center h-80 text-white flex items-center justify-center text-center px-4" style="background-image: url('../Gambar/Banner/full-4k-assorted-fruits-gbkgp9whmy8kpm0s.jpg');">
+  <div class="flex flex-col items-center justify-center">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4" style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5)">Product Area</h2>
+    <p class="text-gray-100 max-w-xl" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.5)">
+      We partner with trusted local farmers to bring you quality you can taste and freshness you can trust.
+    </p>
+  </div>
+</section>
+
+  <section class="px-6 md:px-20 py-6">
+  <div class="flex flex-wrap items-center gap-4">
+    <input type="text" id="searchInput" placeholder="Search products..." class="border border-gray-300 rounded px-4 py-2 w-full md:w-1/3" onkeyup="searchProducts()"/>
+
+  <div class="flex flex-wrap gap-2">
+    <button class="filter-btn bg-green-600 text-white px-4 py-2 rounded" onclick="filterProducts('all')" data-category="all">All</button>
+    <button class="filter-btn bg-gray-100 hover:bg-green-100 px-4 py-2 rounded" onclick="filterProducts('fruits')" data-category="fruits">Fruits</button>
+    <button class="filter-btn bg-gray-100 hover:bg-green-100 px-4 py-2 rounded" onclick="filterProducts('vegetables')" data-category="vegetables">Vegetables</button>
+    <button class="filter-btn bg-gray-100 hover:bg-green-100 px-4 py-2 rounded" onclick="filterProducts('meat')" data-category="meat">Meat & Poultry</button>
+    <button class="filter-btn bg-gray-100 hover:bg-green-100 px-4 py-2 rounded" onclick="filterProducts('dairy')" data-category="dairy">Dairy & Eggs</button>
+  </div>
+</section>
+
+  <section class="px-6 md:px-20 mb-16">
+  <h3 class="text-2xl font-bold mb-6">Today's Best Selling Product</h3>
+
+  <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+
+  <!-- Banana -->
+  <div class="product-card" data-category="fruits">
+    <a href="product-detail.html?id=v13">
+      <div class="border rounded-lg p-4 text-center transition transform hover:scale-105 hover:shadow-md bg-white">
+        <img src="../Gambar/Best Selling Product/pngtree-banana-yellow-fruit-banana-skewers-png-image_5944324.png" alt="Banana" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Banana</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 18.900,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Banana')" class="mt-2 bg-green-600 hover:bg-green-700 transition-colors text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Pineapple -->
+  <div class="product-card" data-category="fruits">
+    <a href="product-detail.html?id=v14">
+      <div class="border rounded-lg p-4 text-center transition transform hover:scale-105 hover:shadow-md bg-white">
+        <img src="../Gambar/Best Selling Product/pngtree-fresh-pineapple-png-png-image_11590302.png" alt="Pineapple" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Pineapple</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 9.700,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Pineapple')" class="mt-2 bg-green-600 hover:bg-green-700 transition-colors text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Carrot -->
+  <div class="product-card" data-category="vegetables">
+    <a href="product-detail.html?id=v15">
+      <div class="border rounded-lg p-4 text-center transition transform hover:scale-105 hover:shadow-md bg-white">
+        <img src="../Gambar/Best Selling Product/freshe-carrots-transparent-image-png-4381743278283nh9pg1wml1.png" alt="Carrot" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Carrot</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 6.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Carrot')" class="mt-2 bg-green-600 hover:bg-green-700 transition-colors text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Chicken -->
+  <div class="product-card" data-category="meat">
+    <a href="product-detail.html?id=v16">
+      <div class="border rounded-lg p-4 text-center transition transform hover:scale-105 hover:shadow-md bg-white">
+        <img src="../Gambar/Best Selling Product/png-clipart-fresh-whole-chicken-whole-chicken-chicken-removebg-preview.png" alt="Chicken" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Chicken</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 28.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Chicken')" class="mt-2 bg-green-600 hover:bg-green-700 transition-colors text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Eggs -->
+  <div class="product-card" data-category="dairy">
+    <a href="product-detail.html?id=v17">
+      <div class="border rounded-lg p-4 text-center transition transform hover:scale-105 hover:shadow-md bg-white">
+        <img src="../Gambar/Best Selling Product/pngtree-basket-with-eggs-png-image_12653449-removebg-preview.png" alt="Egg" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Eggs</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 12.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Eggs')" class="mt-2 bg-green-600 hover:bg-green-700 transition-colors text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Broccoli -->
+  <div class="product-card" data-category="vegetables">
+    <a href="product-detail.html?id=v18">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/png-transparent-broccoli-organic-food-vegetable-broccoli-leaf-vegetable-food-cooking-thumbnail-removebg-preview.png" alt="Broccoli" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Broccoli</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 7.500,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Broccoli')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Tomato -->
+  <div class="product-card" data-category="vegetables">
+    <a href="product-detail.html?id=v19">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/pngtree-red-fresh-tomato-with-green-leaf-png-image_6561484.png" alt="Tomato" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Tomato</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 5.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Tomato')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Beef -->
+  <div class="product-card" data-category="meat">
+    <a href="product-detail.html?id=v20">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/405497191_c9bfae04-3ba6-44c1-9634-51eaf8795101-removebg-preview.png" alt="Beef" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Beef</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 45.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Beef')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Sausages -->
+  <div class="product-card" data-category="meat">
+    <a href="product-detail.html?id=v21">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/images-removebg-preview.png" alt="Sausages" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Sausages</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 18.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Sausages')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Quail Eggs -->
+  <div class="product-card" data-category="dairy">
+    <a href="product-detail.html?id=v22">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/pngtree-quail-eggs-food-delicious-png-image_6697485.jpg" alt="Quail Eggs" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Quail Eggs</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 10.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Quail Eggs')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+
+  <!-- Duck Eggs -->
+  <div class="product-card" data-category="dairy">
+    <a href="product-detail.html?id=v23">
+      <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+        <img src="../Gambar/Best Selling Product/images-removebg-preview (1).png" alt="Duck Eggs" class="mx-auto mb-2 h-24 object-contain">
+        <p class="font-semibold">Duck Eggs</p>
+        <p class="text-red-600 font-bold text-sm">Rp. 14.000,00</p>
+      </div>
+    </a>
+    <button onclick="addToCart('Duck Eggs')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+  </div>
+  <!-- Mango -->
+<div class="product-card" data-category="fruits">
+  <a href="product-detail.html?id=v24">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-sweet-mango-fruit-png-png-image_11495826.png" alt="Mango" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Mango</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 15.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Mango')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Apple -->
+<div class="product-card" data-category="fruits">
+  <a href="product-detail.html?id=v25">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-fresh-apple-fruit-red-png-image_10203073.png" alt="Apple" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Apple</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 13.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Apple')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Orange -->
+<div class="product-card" data-category="fruits">
+  <a href="product-detail.html?id=v26">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-orange-png-png-image_3619070-removebg-preview.png" alt="Orange" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Orange</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 11.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Orange')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Spinach -->
+<div class="product-card" data-category="vegetables">
+  <a href="product-detail.html?id=v27">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/a-bunch-of-green-spinach-vegetables-isolated-on-a-transparent-background-free-png.webp" alt="Spinach" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Spinach</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 4.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Spinach')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Zucchini -->
+<div class="product-card" data-category="vegetables">
+  <a href="product-detail.html?id=v28">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/zucchini-transparent-background-png.webp" alt="Kale" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Zucchini</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 12.500,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Kale')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Kale -->
+<div class="product-card" data-category="vegetables">
+  <a href="product-detail.html?id=v28">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-kale-diet-green-color-png-image_3580499-removebg-preview.png" alt="Kale" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Kale</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 6.500,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Kale')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Lamb -->
+<div class="product-card" data-category="meat">
+  <a href="product-detail.html?id=v29">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-lamb-chops-raw-lamb-png-image_9936899.png" alt="Lamb" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Lamb</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 60.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Lamb')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Turkey -->
+<div class="product-card" data-category="meat">
+  <a href="product-detail.html?id=v29">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/yummy-thanksgiving-turkey-png.webp" alt="Lamb" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Turkey</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 100.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Lamb')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Ground Beef -->
+<div class="product-card" data-category="meat">
+  <a href="product-detail.html?id=v30">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/pngtree-ground-beef-meat-red-png-image_10138029.png" alt="Ground Beef" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Ground Beef</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 38.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Ground Beef')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+<!-- Brown Eggs -->
+<div class="product-card" data-category="dairy">
+  <a href="product-detail.html?id=v31">
+    <div class="border rounded-lg p-4 text-center bg-white hover:shadow-md transition">
+      <img src="../Gambar/Best Selling Product/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA5L3Jhd3BpeGVsb2ZmaWNlNl9waG90b19vZl9icm93bl9jaGlja2VuX2VnZ3NfaXNvbGF0ZWRfb25fd2hpdGVfYl8xZTI4NGFiNi1iZmYyLTRjNzYtOTEzYi00NDlkYzI1MTVhYTMucG-removebg-preview.png" alt="Brown Eggs" class="mx-auto mb-2 h-24 object-contain">
+      <p class="font-semibold">Brown Eggs</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 13.000,00</p>
+    </div>
+  </a>
+  <button onclick="addToCart('Brown Eggs')" class="mt-2 bg-green-600 hover:bg-green-700 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+</div>
+
+
+</div>
+
+<div class="flex justify-center items-center gap-2 mt-8 flex-wrap px-4">
+  <button id="prevPage" class="px-4 py-1 border rounded hover:bg-green-100">Prev</button>
+  <div id="paginationButtons" class="flex gap-1 flex-wrap"></div>
+  <button id="nextPage" class="px-4 py-1 border rounded hover:bg-green-100">Next</button>
+</div>
+  </section>
+
+  <footer class="bg-green-600 text-white p-6 mt-10">
+  <div class="grid md:grid-cols-4 gap-6 text-sm max-w-6xl mx-auto">
+    <div>
+      <h4 class="font-bold mb-2">Fresh Farm</h4>
+      <p>Grown with care, harvested with heart — FreshFarm brings you quality you can taste and trust in every product we deliver.</p>
+      <p class="mt-2">Our Social</p>
+      <div class="flex gap-2 mt-1">
+        <span>✖</span><span>📧</span><span>🔗</span>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">NAVIGATION</h4>
+      <p>Home</p>
+      <p>Product</p>
+      <p>About Us</p>
+      <p>Cart</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">CUSTOMER SUPPORT</h4>
+      <p>FAQ</p>
+      <p>Shipping & Returns</p>
+      <p>Privacy & Policy</p>
+      <p>Help</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">CONTACT US</h4>
+      <p>freshfarm@business.co.id</p>
+      <p>+62 8123-4567890</p>
+    </div>
+  </div>
+  <p class="text-center text-xs mt-6">© 2025 - Fresh Farm. All Rights Reserved.</p>
+</footer>
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>

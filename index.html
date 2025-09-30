@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Farm</title>
+   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+   <script src="filter.js" defer></script>
+</head>
+<body class="bg-white">
+ <header class="p-6 shadow-md bg-white relative">
+  <div class="relative flex items-center justify-center gap-10 max-w-screen-xl mx-auto">
+    
+    <!-- PRODUCT -->
+    <a href="product.html" class="hover:text-green-600 text-sm hidden md:block">PRODUCT</a>
+
+    <!-- LOGO FRESH FARM -->
+    <a href="index.html">
+      <h1 class="text-xl font-bold" style="color: purple;">
+        Fresh<span style="color: #397a53"> Farm</span>
+      </h1>
+    </a>
+
+    <!-- CART -->
+    <a href="cart.html" class="relative hover:text-green-600 text-sm hidden md:block">
+      CART
+      <span id="cart-count" class="absolute -top-2 -right-4 bg-red-600 text-white text-xs rounded-full px-2 hidden">0</span>
+    </a>
+
+    <!-- PROFILE ICON (kanan atas) -->
+    <a href="login.html" class="absolute right-6 top-1/2 transform -translate-y-1/2 hidden md:flex items-center gap-2 text-sm text-gray-700">
+      <span>Log out</span>
+      <img src="../Gambar/png-transparent-computer-icons-google-account-scalable-graphics-computer-file-my-account-icon-rim-123rf-symbol-thumbnail.png"
+           class="w-6 h-6" alt="Profile Icon" />
+    </a>
+
+    <!-- Hamburger Button for Mobile -->
+    <button id="hamburger" class="absolute left-4 top-1/2 transform -translate-y-1/2 md:hidden">
+      ☰
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden hidden px-6 py-4 bg-white border-t border-gray-200 flex flex-col gap-3 text-sm">
+    <a href="product.html" class="hover:text-green-600">PRODUCT</a>
+    <a href="cart.html" class="hover:text-green-600 relative">
+      CART
+      <span class="absolute -top-2 -right-4 bg-red-600 text-white text-xs rounded-full px-2 hidden">0</span>
+    </a>
+    <a href="login.html" class="flex items-center gap-2 text-gray-700">
+      <span>Log out</span>
+      <img src="../Gambar/png-transparent-computer-icons-google-account-scalable-graphics-computer-file-my-account-icon-rim-123rf-symbol-thumbnail.png"
+           class="w-6 h-6" alt="Profile Icon" />
+    </a>
+  </div>
+</header>
+
+
+
+
+ <section class="bg-cover bg-center bg-no-repeat h-screen text-white flex items-center justify-center" style="background-image: url('../Gambar/Banner/full-4k-assorted-fruits-gbkgp9whmy8kpm0s.jpg');">
+  <h2 class="text-4xl md:text-5xl font-bold text-center" style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5)">
+    Farm-Fresh Goodness Delivered Daily
+  </h2>
+</section>
+
+  <section class="py-16 px-4 md:px-20">
+  <div class="flex flex-col lg:flex-row items-center justify-center gap-10">
+     <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+  <img src="../Gambar/Banner/free-photo-of-smiling-woman-holding-freshly-harvested-mangoes.jpeg" 
+       class="rounded-xl shadow-md max-w-xs w-full object-contain" 
+       alt="Image 1">
+
+       
+  <img src="../Gambar/Banner/pexels-pedrofurtadoo-28903094.jpg" 
+     class="rounded-xl shadow-md max-w-xs w-full object-contain mt-0 md:mt-10" 
+     alt="Image 2">
+    </div>
+    <div class="text-left mt-8 lg:mt-0 lg:ml-10 max-w-xl">
+      <h3 class="text-xl md:text-2xl font-bold">Trusted Organic Food Store</h3>
+      <p class="mt-4 text-sm md:text-base max-h-52 overflow-y-auto">
+        We are also proud to support local farmers committed to sustainable and organic farming practices. Every product we offer is the result of their hard work, which we deliver directly to you through fast and hygienic shipping. With Fresh Farm, you not only get fresh fruits, but also contribute to environmental sustainability and the empowerment of farming communities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-4 px-4 sm:px-10 md:px-20 mb-16">
+  <div class="flex bg-gray-100 items-center justify-between p-6 rounded-lg">
+    <img src="../Gambar/Category/fruits-strawberry-orange-grapefruit-apples-blueberries-pineapple-png.png" alt="Fruits" class="w-36 md:w-44 object-contain">
+    <div class="text-right">
+      <p class="font-bold text-lg md:text-2xl">Farm-Fresh<br>Fruits</p>
+      <a href="#" class="text-green-600 text-sm font-semibold mt-2 inline-block">See more >></a>
+    </div>
+  </div>
+
+  <div class="flex bg-yellow-100 items-center justify-between p-6 rounded-lg">
+    <img src="../Gambar/Category/pngtree-egg-carton-isolated-on-transparent-background-png-image_12286169.png" alt="Eggs" class="w-36 md:w-44 object-contain">
+    <div class="text-right">
+      <p class="font-bold text-lg md:text-2xl">Diary n<br>Eggs</p>
+      <a href="#" class="text-green-600 text-sm font-semibold mt-2 inline-block">See more >></a>
+    </div>
+  </div>
+
+  <div class="flex bg-pink-100 items-center justify-between p-6 rounded-lg">
+    <img src="../Gambar/Category/66df3ec066f58.png" alt="Meat" class="w-36 md:w-44 object-contain">
+    <div class="text-right">
+      <p class="font-bold text-lg md:text-2xl">Freshh Meat n<br>Poultry</p>
+      <a href="#" class="text-green-600 text-sm font-semibold mt-2 inline-block">See more >></a>
+    </div>
+  </div>
+
+  <div class="flex bg-green-100 items-center justify-between p-6 rounded-lg">
+    <img src="../Gambar/Category/png-clipart-vegetable-food-tomato-grocery-store-salad-fresh-fruits-and-vegetables-bunch-of-vegetables-natural-foods-leaf-vegetable-removebg-preview.png" alt="Vegetables" class="w-36 md:w-44 object-contain">
+    <div class="text-right">
+      <p class="font-bold text-lg md:text-2xl">Fresh Vegetables</p>
+      <a href="#" class="text-green-600 text-sm font-semibold mt-2 inline-block">See more >></a>
+    </div>
+  </div>
+</section>
+
+<section class="px-6 md:px-20 mb-16">
+  <h3 class="text-2xl font-bold mb-6">Today's Best Selling Product</h3>
+
+  <div class="flex flex-wrap gap-4 mb-6 text-sm font-medium text-gray-700" id="tab-buttons">
+  <button onclick="showTab('vegetables')" id="btn-vegetables" class="tab-btn hover:text-green-600">Fresh Vegetables</button>
+  <button onclick="showTab('meat')" id="btn-meat" class="tab-btn hover:text-green-600">Fresh Meat n Poultry</button>
+  <button onclick="showTab('fruits')" id="btn-fruits" class="tab-btn text-green-600 border-b-2 border-green-600">Farm-Fresh Fruits</button>
+  <button onclick="showTab('dairy')" id="btn-dairy" class="tab-btn hover:text-green-600">Dairy n Eggs</button>
+</div>
+
+  <!-- Produk: Fruits -->
+  <div id="tab-fruits" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+    <!-- Banana -->
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/pngtree-banana-yellow-fruit-banana-skewers-png-image_5944324.png" alt="Banana" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★☆</div>
+      <p class="font-semibold">Banana</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 18.900,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+
+    <!-- Pineapple -->
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/pngtree-fresh-pineapple-png-png-image_11590302.png" alt="Pineapple" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★★</div>
+      <p class="font-semibold">Pineapple</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 9.700,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Produk: Vegetables -->
+  <div id="tab-vegetables" class="hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/pngtree-red-fresh-tomato-with-green-leaf-png-image_6561484.png" alt="Tomato" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★★</div>
+      <p class="font-semibold">Tomato</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 5.000,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/png-transparent-broccoli-organic-food-vegetable-broccoli-leaf-vegetable-food-cooking-thumbnail-removebg-preview.png" alt="Broccoli" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★☆</div>
+      <p class="font-semibold">Broccoli</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 7.500,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Produk: Meat -->
+  <div id="tab-meat" class="hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/405497191_c9bfae04-3ba6-44c1-9634-51eaf8795101-removebg-preview.png" alt="Beef" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★☆</div>
+      <p class="font-semibold">Beef</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 45.000,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/images-removebg-preview.png" alt="Sausages" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★☆☆</div>
+      <p class="font-semibold">Sausages</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 18.000,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Produk: Dairy -->
+  <div id="tab-dairy" class="hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/pngtree-quail-eggs-food-delicious-png-image_6697485.jpg" alt="Quail Eggs" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★☆</div>
+      <p class="font-semibold">Quail Eggs</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 10.000,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+
+    <div class="border rounded-lg p-4 text-center bg-white">
+      <img src="../Gambar/Best Selling Product/images-removebg-preview (1).png" alt="Duck Eggs" class="mx-auto mb-2 h-24 object-contain">
+      <div class="text-yellow-500 text-sm mb-1">★★★★★</div>
+      <p class="font-semibold">Duck Eggs</p>
+      <p class="text-red-600 font-bold text-sm">Rp. 14.000,00</p>
+      <button class="mt-2 bg-green-600 text-white w-full py-1 rounded text-sm">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+
+  <section class="px-6 md:px-20 py-16 bg-gray-50">
+  <h3 class="text-2xl font-bold text-center mb-10">Why Do People Love Fresh Farm</h3>
+  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+    <div class="bg-green-100 p-6 rounded-lg shadow text-center flex flex-col items-center">
+      <h4 class="font-bold">John Doe, 39</h4>
+      <p class="text-sm text-gray-600 mb-4">- Businessman</p>
+      <p class="text-sm italic mb-4">“Ever since I started using FreshFarm, I no longer worry about getting fresh and clean produce for my family. Everything arrives on time and in perfect condition — it feels like shopping straight from the farm!”</p>
+      <span class="text-3xl text-green-700">❝</span>
+    </div>
+
+    <div class="bg-blue-100 p-6 rounded-lg shadow text-center flex flex-col items-center">
+      <h4 class="font-bold">Dimas, 28</h4>
+      <p class="text-sm text-gray-600 mb-4">- Office Worker</p>
+      <p class="text-sm italic mb-4">“FreshFarm makes my busy life so much easier. I just order from my desk, and by the next morning, I have fresh cooking ingredients at my door. Super convenient!”</p>
+      <span class="text-3xl text-green-700">❝</span>
+    </div>
+
+    <div class="bg-pink-100 p-6 rounded-lg shadow text-center flex flex-col items-center">
+      <h4 class="font-bold">Mrs. Sri, 68</h4>
+      <p class="text-sm text-gray-600 mb-4">- Retired Teacher</p>
+      <p class="text-sm italic mb-4">“I love how everything from FreshFarm tastes natural, just like the old days. The fruits and vegetables are fresh, simple, and never over-packaged. It reminds me of my childhood.”</p>
+      <span class="text-3xl text-green-700">❝</span>
+    </div>
+
+    <div class="bg-yellow-50 p-6 rounded-lg shadow text-center flex flex-col items-center">
+      <h4 class="font-bold">Amelia, 40</h4>
+      <p class="text-sm text-gray-600 mb-4">- Restaurant Owner</p>
+      <p class="text-sm italic mb-4">“FreshFarm has been a huge support for my business. They consistently deliver top-quality vegetables and meats, and my customers really notice the difference. Highly recommended!”</p>
+      <span class="text-3xl text-green-700">❝</span>
+    </div>
+
+  </div>
+</section>
+
+  <section class="px-6 md:px-20 py-16 bg-pink-200">
+  <div class="flex flex-col md:flex-row items-center justify-between">
+    
+    <div class="text-left md:w-1/2 mb-8 md:mb-0 md:pl-20">
+      <h3 class="text-2xl font-bold mb-2">Flat 50% Off On Fresh Organic</h3>
+      <p class="mb-4 text-gray-700">Additional 50% off on vegetables & fruits</p>
+      <a href="#" class="text-green-700 font-medium inline-flex items-center">
+        Shop Now
+        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="md:w-1/2 flex justify-center">
+      <img src="../Gambar/Promo/png-transparent-common-grape-vine-cranberry-juice-food-grape-natural-foods-oil-grape-removebg-preview.png" 
+           alt="Promo"
+           class="max-w-xs md:max-w-sm" />
+    </div>
+
+  </div>
+</section>
+
+  <section class="px-6 md:px-20 py-16 text-center">
+    <h3 class="text-2xl font-bold mb-4">Join Our FreshFarm Newsletter & Special Offers</h3>
+    <form class="max-w-xl mx-auto flex items-center gap-2">
+      <input type="email" class="border border-gray-300 rounded p-2 flex-grow" placeholder="Enter your email">
+      <button class="bg-green-600 text-white px-4 py-2 rounded">Submit</button>
+    </form>
+  </section>
+
+  <footer class="bg-green-600 text-white p-6 mt-10">
+  <div class="grid gap-6 md:grid-cols-4 text-sm max-w-6xl mx-auto">
+    <div>
+      <h4 class="font-bold mb-2">Fresh Farm</h4>
+      <p>Grown with care, harvested with heart — FreshFarm brings you quality you can taste and trust in every product we deliver.</p>
+      <p class="mt-2">Our Social</p>
+      <div class="flex gap-2 mt-1">
+        <span>✖</span><span>📧</span><span>🔗</span>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">NAVIGATION</h4>
+      <p>Home</p>
+      <p>Product</p>
+      <p>About Us</p>
+      <p>Cart</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">CUSTOMER SUPPORT</h4>
+      <p>FAQ</p>
+      <p>Shipping & Returns</p>
+      <p>Privacy & Policy</p>
+      <p>Help</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-2">CONTACT US</h4>
+      <p>freshfarm@business.co.id</p>
+      <p>+62 8123-4567890</p>
+    </div>
+  </div>
+  <p class="text-center text-xs mt-6">© 2025 - Fresh Farm. All Rights Reserved.</p>
+</footer>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>
